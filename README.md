@@ -1,3 +1,23 @@
+# Website of FM Fact Label
+The source of https://fmfactlabel.github.io/. It is made with Jekyll, and GitHub publishes it on every push to `main`.
+
+- **Presentation pages:** edit them here. The main one is `index.md`, and the menu and the title are in `_config.yml`.
+- **`app` folder:** do not edit it. It is generated from the repository `fmfactlabel/factlabel`, and each publication replaces it.
+
+To change a page:
+
+```
+git pull
+git add -A
+git commit -m "Describe the change"
+git push
+```
+Edit the page after `git pull`, which is needed because the publication of `app` also adds commits here.
+
+The rest of this file is the documentation of the theme.
+
+---
+
 # [Alembic](https://alembic.darn.es/)
 [![Gem Version](https://badge.fury.io/rb/alembic-jekyll-theme.svg)](https://badge.fury.io/rb/alembic-jekyll-theme)
 
